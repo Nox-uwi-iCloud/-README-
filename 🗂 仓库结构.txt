@@ -1,0 +1,10 @@
+-README-/
+├── README.md              # 本文件（仓库说明 + 模板索引）
+├── LICENSE                # MIT 许可证
+├── CONTRIBUTING.md        # 贡献指南（待添加）
+└── templates/             # 所有模板文件
+    ├── general.md
+    ├── html.md
+    ├── python.md
+    ├── api.md
+    └── cli.md
