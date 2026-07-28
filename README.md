@@ -49,3 +49,7 @@
 git clone https://github.com/你的用户名/readme-templates.git
 cd readme-templates/templates
 # 选择你需要的模板文件，复制到你的项目中
+
+### 方式三：在线预览
+
+所有模板都已包含在本 README 中，向下滚动即可查看。
